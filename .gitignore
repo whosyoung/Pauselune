@@ -1,0 +1,12 @@
+/dist/
+/qa/
+*.exe
+*.zip
+*.dat
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+settings.json
+/sounds/
