@@ -1,18 +1,19 @@
-# Pauselune
+<h1 align="center">Pauselune</h1>
 
-**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+<p align="center"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a></p>
 
-A portable Pomodoro timer for Windows 11 with a distraction-free desktop, a floating progress indicator, and optional Spotify playback control.
+<p align="center"><strong>A portable Pomodoro timer for Windows 11 with a focus desktop and optional Spotify playback control.</strong></p>
 
-[Download for Windows](https://github.com/whosyoung/Pauselune/releases/latest)
+<p align="center">
+  月下小憩 · Windows 番茄钟 / 专注计时器<br>
+  月のひと休み · Windows 用 ポモドーロタイマー / 集中タイマー
+</p>
 
-## Features
+<p align="center"><strong><a href="https://github.com/whosyoung/Pauselune/releases/latest">Download for Windows x64</a></strong> · <a href="#get-started">Get started</a> · <a href="#connect-spotify">Connect Spotify</a></p>
 
-- **Focus and breaks.** Start with a 25-minute focus session and a 5-minute break. Adjust both lengths in Settings.
-- **Focus desktop.** Show your wallpaper and a floating progress indicator while the timer runs. Minimize other windows when starting or resuming, and choose apps to limit during focus. The desktop stays in place during breaks, when those apps are available again. Pause or quit to restore your regular desktop.
-- **Progress and alerts.** Choose from nine floating indicator styles, pick a corner and size, and optionally show minutes and seconds. Set separate alerts for focus and breaks, or use your own MP3 or WAV.
-- **Spotify, if you want it.** Save playlists and resume from the last track and position. Pauselune pauses playback on the selected device at the start of a break and resumes the same track at the next focus session if it is still paused there.
-- **Three languages.** English, Simplified Chinese, and Japanese. Change the language in Settings to update the interface and quotations. Each quote links to its source and the next quote uses a different author.
+<p align="center">
+  <a href="docs/screenshots/timer.webp"><img src="docs/screenshots/timer.webp" width="300" alt="Pauselune focus panel with a countdown, a quotation, and timer controls"></a>
+</p>
 
 ## Get started
 
@@ -22,6 +23,27 @@ A portable Pomodoro timer for Windows 11 with a distraction-free desktop, a floa
 4. To quit, use **Quit** at the bottom of the panel. The close button just hides the panel.
 
 If you are upgrading from Focus, quit Focus first. Pauselune can use its existing local settings, playlist bookmarks, and Spotify authorization on the same Windows account.
+
+## Features
+
+- **Focus and breaks.** Start with a 25-minute focus session and a 5-minute break. Adjust both lengths in Settings.
+- **Focus desktop.** Show your wallpaper and a floating progress indicator while the timer runs. Minimize other windows when starting or resuming, and choose apps to limit during focus. The desktop stays in place during breaks, when those apps are available again. Pause or quit to restore your regular desktop.
+- **Progress and alerts.** Choose from nine floating indicator styles, pick a corner and size, and optionally show minutes and seconds. Set separate alerts for focus and breaks, or use your own MP3 or WAV.
+- **Spotify, if you want it.** Save playlists and resume from the last track and position. Pauselune pauses playback on the selected device at the start of a break and resumes the same track at the next focus session if it is still paused there.
+- **Three languages.** English, Simplified Chinese, and Japanese. Change the language in Settings to update the interface and quotations. Each quote links to its source and the next quote uses a different author.
+
+## Screenshots
+
+<p align="center">
+  <a href="docs/screenshots/focus-desktop.webp"><img src="docs/screenshots/focus-desktop.webp" width="850" alt="Windows wallpaper with a Pauselune battery-style floating timer in the lower-right corner"></a><br>
+  <sub>The focus desktop keeps the floating timer visible in the lower-right corner while the rest of the desktop is clear.</sub>
+</p>
+
+<p align="center">
+  <a href="docs/screenshots/focus-settings.webp"><img src="docs/screenshots/focus-settings.webp" width="260" alt="Pauselune settings showing nine floating progress styles and app limits"></a>
+  <a href="docs/screenshots/spotify.webp"><img src="docs/screenshots/spotify.webp" width="260" alt="Pauselune Spotify panel with track, volume, and playlist controls"></a><br>
+  <sub>Customize the floating timer · Control Spotify playlists</sub>
+</p>
 
 ## Connect Spotify
 

@@ -1,18 +1,14 @@
-# 月下小憩（Pauselune）
+<h1 align="center">月下小憩（Pauselune）</h1>
 
-[English](README.md) · **简体中文** · [日本語](README.ja.md)
+<p align="center"><a href="README.md">English</a> · <strong>简体中文</strong> · <a href="README.ja.md">日本語</a></p>
 
-适用于 Windows 11 的便携番茄钟。提供专注桌面、悬浮进度和可选的 Spotify 播放控制。
+<p align="center"><strong>适用于 Windows 11 的便携番茄钟，支持专注桌面、悬浮进度和可选的 Spotify 播放控制。</strong></p>
 
-[下载 Windows 版](https://github.com/whosyoung/Pauselune/releases/latest)
+<p align="center"><strong><a href="https://github.com/whosyoung/Pauselune/releases/latest">下载 Windows x64 版</a></strong> · <a href="#快速开始">快速开始</a> · <a href="#连接-spotify">连接 Spotify</a></p>
 
-## 功能
-
-- **番茄钟**：默认专注 25 分钟、休息 5 分钟，可以在设置中分别调整。
-- **专注桌面**：计时期间显示壁纸和悬浮进度。可在开始或继续时最小化其他窗口，也可限制指定应用。休息时保留专注桌面，同时解除应用限制。暂停或退出后恢复普通桌面。
-- **进度和提示音**：提供九种悬浮样式，可选位置、大小及是否显示分秒。可分别设置专注和休息的提示音，也可以导入 MP3 或 WAV。
-- **可选 Spotify 控制**：保存歌单以及上次的曲目和播放进度。休息开始时暂停所选设备上的音乐。下一轮专注开始时，如果原曲仍在该设备上暂停，就继续播放。
-- **三语界面**：支持英语、简体中文和日语。切换语言后，界面和名言同步更新。每句名言都附有出处链接，换一句时会更换作者。
+<p align="center">
+  <a href="docs/screenshots/timer.webp"><img src="docs/screenshots/timer.webp" width="300" alt="月下小憩的专注面板，显示倒计时、名言和计时按钮"></a>
+</p>
 
 ## 快速开始
 
@@ -22,6 +18,27 @@
 4. 从面板底部选择**退出程序**。右上角关闭按钮只会收起面板。
 
 从 Focus 升级时，请先退出旧版。使用同一个 Windows 账号时，月下小憩可以继续使用之前保存的设置、歌单进度和 Spotify 授权。
+
+## 功能
+
+- **番茄钟**：默认专注 25 分钟、休息 5 分钟，可以在设置中分别调整。
+- **专注桌面**：计时期间显示壁纸和悬浮进度。可在开始或继续时最小化其他窗口，也可限制指定应用。休息时保留专注桌面，同时解除应用限制。暂停或退出后恢复普通桌面。
+- **进度和提示音**：提供九种悬浮样式，可选位置、大小及是否显示分秒。可分别设置专注和休息的提示音，也可以导入 MP3 或 WAV。
+- **可选 Spotify 控制**：保存歌单以及上次的曲目和播放进度。休息开始时暂停所选设备上的音乐。下一轮专注开始时，如果原曲仍在该设备上暂停，就继续播放。
+- **三语界面**：支持英语、简体中文和日语。切换语言后，界面和名言同步更新。每句名言都附有出处链接，换一句时会更换作者。
+
+## 界面截图
+
+<p align="center">
+  <a href="docs/screenshots/focus-desktop.webp"><img src="docs/screenshots/focus-desktop.webp" width="850" alt="专注桌面显示 Windows 壁纸，右下角是电池样式的悬浮计时器"></a><br>
+  <sub>专注桌面只显示壁纸和悬浮进度。右下角显示的是电池样式。</sub>
+</p>
+
+<p align="center">
+  <a href="docs/screenshots/focus-settings.webp"><img src="docs/screenshots/focus-settings.webp" width="260" alt="显示九种悬浮进度样式和应用限制选项的设置面板"></a>
+  <a href="docs/screenshots/spotify.webp"><img src="docs/screenshots/spotify.webp" width="260" alt="带有曲目、音量和歌单控制的 Spotify 音乐面板"></a><br>
+  <sub>自定义悬浮计时器 · 控制 Spotify 播放和歌单</sub>
+</p>
 
 ## 连接 Spotify
 
